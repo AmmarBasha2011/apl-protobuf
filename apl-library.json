@@ -1,0 +1,20 @@
+{
+  "name": "protobuf",
+  "package": "protobuf",
+  "version": "1.0.0",
+  "title": "مكتبة protobuf — رسائل Protobuf للغة APL",
+  "description": "رسائل Protobuf. كلمات عربية للغة APL تلف حزمة google.protobuf.",
+  "entry": "protobuf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "protobuf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "protobuf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-protobuf"
+}
