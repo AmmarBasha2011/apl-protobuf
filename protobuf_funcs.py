@@ -14,22 +14,16 @@ PROTOBUF_FUNCS = {
     "بروتوبف_بروتوبوف_أي_نوع_اسم": "google.protobuf.any.type_name",
     "بروتوبف_بروتوبوف_أي_هل_نوع": "google.protobuf.any.is_type",
     "بروتوبف_بروتوبوف_أي_ونباك": "google.protobuf.any.unpack",
-    "بروتوبف_بروتوبوف_أي_ونباك_اس": "google.protobuf.any.unpack_as",
     "بروتوبف_بروتوبوف_ابي_ب_2_ابي": "google.protobuf.api_pb2.Api",
     "بروتوبف_بروتوبوف_ابي_ب_2_ميثود": "google.protobuf.api_pb2.Method",
     "بروتوبف_بروتوبوف_ابي_ب_2_ميكسين": "google.protobuf.api_pb2.Mixin",
-    "بروتوبف_بروتوبوف_بروتو_امسح_فيلد": "google.protobuf.proto.clear_field",
-    "بروتوبف_بروتوبوف_بروتو_امسح_ميساج": "google.protobuf.proto.clear_message",
     "بروتوبف_بروتوبوف_بروتو_بارس": "google.protobuf.proto.parse",
     "بروتوبف_بروتوبوف_بروتو_بارس_طول_بريفيكسيد": "google.protobuf.proto.parse_length_prefixed",
     "بروتوبف_بروتوبوف_بروتو_بويلدير_ماك_سيمبل_بروتو_كلاس": "google.protobuf.proto_builder.MakeSimpleProtoClass",
-    "بروتوبف_بروتوبوف_بروتو_بيت_حجم": "google.protobuf.proto.byte_size",
     "بروتوبف_بروتوبوف_بروتو_جسون_بارس": "google.protobuf.proto_json.parse",
     "بروتوبف_بروتوبوف_بروتو_جسون_سيرياليز": "google.protobuf.proto_json.serialize",
     "بروتوبف_بروتوبوف_بروتو_سيرياليز": "google.protobuf.proto.serialize",
     "بروتوبف_بروتوبوف_بروتو_سيرياليز_طول_بريفيكسيد": "google.protobuf.proto.serialize_length_prefixed",
-    "بروتوبف_بروتوبوف_بروتو_نص_بارس": "google.protobuf.proto_text.parse",
-    "بروتوبف_بروتوبوف_بروتو_نص_سيرياليز": "google.protobuf.proto_text.serialize",
     "بروتوبف_بروتوبوف_بيكست_كب_ميساج_جينيراتيد_بروتوكول_ميساج_نوع": "google.protobuf.pyext.cpp_message.GeneratedProtocolMessageType",
     "بروتوبف_بروتوبوف_تيميستامب_إلى_تاريخ_ووقت": "google.protobuf.timestamp.to_datetime",
     "بروتوبف_بروتوبوف_تيميستامب_إلى_ثوانٍ": "google.protobuf.timestamp.to_seconds",
@@ -257,19 +251,16 @@ PROTOBUF_FUNCS = {
     "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_سكيب_ريفيرينك_ليك_تشيكير": "google.protobuf.internal.testing_refleaks.SkipReferenceLeakChecker",
     "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_لوكال_تيست_نتيجة": "google.protobuf.internal.testing_refleaks.LocalTestResult",
     "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_لوكال_تيست_نتيجة_أضف_خطأ": "google.protobuf.internal.testing_refleaks.LocalTestResult.addError",
-    "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_لوكال_تيست_نتيجة_أضف_دوراتيون": "google.protobuf.internal.testing_refleaks.LocalTestResult.addDuration",
     "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_لوكال_تيست_نتيجة_أضف_سكيب": "google.protobuf.internal.testing_refleaks.LocalTestResult.addSkip",
     "بروتوبف_بروتوبوف_ينتيرنال_تيستينج_ريفليكس_لوكال_تيست_نتيجة_أضف_فيلور": "google.protobuf.internal.testing_refleaks.LocalTestResult.addFailure",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_اقرأ_تاج": "google.protobuf.internal.decoder.ReadTag",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_بايتات_ديكودير": "google.protobuf.internal.decoder.BytesDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_جمّع_ديكودير": "google.protobuf.internal.decoder.GroupDecoder",
-    "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ديكود_تاج": "google.protobuf.internal.decoder.DecodeTag",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ضبط_ريكورسيون_حد": "google.protobuf.internal.decoder.SetRecursionLimit",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_طبّق_ديكودير": "google.protobuf.internal.decoder.MapDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ميساج_ديكودير": "google.protobuf.internal.decoder.MessageDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ميساج_ضبط_عنصر_ديكودير": "google.protobuf.internal.decoder.MessageSetItemDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_نص_ديكودير": "google.protobuf.internal.decoder.StringDecoder",
-    "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_هل_افتراضي_سكالار_قيمة": "google.protobuf.internal.decoder.IsDefaultScalarValue",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ونكنون_ميساج_ضبط_عنصر_ديكودير": "google.protobuf.internal.decoder.UnknownMessageSetItemDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_ديكودير_ينوم_ديكودير": "google.protobuf.internal.decoder.EnumDecoder",
     "بروتوبف_بروتوبوف_ينتيرنال_فيلد_ماسك_فيلد_ماسك": "google.protobuf.internal.field_mask.FieldMask",
@@ -442,9 +433,6 @@ PROTOBUF_FUNCS = {
 }
 
 PROTOBUF_CONSTS = {
-    "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_فيسيبيليتي_LOCAL": "google.protobuf.descriptor_pb2.VISIBILITY_LOCAL",
-    "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_فيسيبيليتي_UNSET": "google.protobuf.descriptor_pb2.VISIBILITY_UNSET",
-    "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_فيسيبيليتي_يكسبورت": "google.protobuf.descriptor_pb2.VISIBILITY_EXPORT",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_1_TEST_ONLY": "google.protobuf.descriptor_pb2.EDITION_1_TEST_ONLY",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_2023": "google.protobuf.descriptor_pb2.EDITION_2023",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_2024": "google.protobuf.descriptor_pb2.EDITION_2024",
@@ -456,7 +444,6 @@ PROTOBUF_CONSTS = {
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_بروتو2": "google.protobuf.descriptor_pb2.EDITION_PROTO2",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_بروتو3": "google.protobuf.descriptor_pb2.EDITION_PROTO3",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_ليجاسي": "google.protobuf.descriptor_pb2.EDITION_LEGACY",
-    "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_ونستابل": "google.protobuf.descriptor_pb2.EDITION_UNSTABLE",
     "بروتوبف_بروتوبوف_ديسكريبتور_ب_2_يديتيون_ونكنون": "google.protobuf.descriptor_pb2.EDITION_UNKNOWN",
     "بروتوبف_بروتوبوف_ديسكريبتور_فيلد_ديسكريبتور_FIRST_ريسيرفيد_FIELD_رقم": "google.protobuf.descriptor.FieldDescriptor.FIRST_RESERVED_FIELD_NUMBER",
     "بروتوبف_بروتوبوف_ديسكريبتور_فيلد_ديسكريبتور_LABEL_ريبيتيد": "google.protobuf.descriptor.FieldDescriptor.LABEL_REPEATED",
@@ -532,7 +519,7 @@ PROTOBUF_CONSTS = {
     "بروتوبف_بروتوبوف_ينتيرنال_وير_فورمات_وينت64_MAX": "google.protobuf.internal.wire_format.UINT64_MAX",
 }
 
-IMPORT_MODULES = ['google.protobuf', 'google.protobuf.any', 'google.protobuf.any_pb2', 'google.protobuf.api_pb2', 'google.protobuf.compiler.plugin_pb2', 'google.protobuf.descriptor', 'google.protobuf.descriptor_database', 'google.protobuf.descriptor_pb2', 'google.protobuf.descriptor_pool', 'google.protobuf.duration', 'google.protobuf.duration_pb2', 'google.protobuf.empty_pb2', 'google.protobuf.field_mask_pb2', 'google.protobuf.internal.api_implementation', 'google.protobuf.internal.builder', 'google.protobuf.internal.containers', 'google.protobuf.internal.decoder', 'google.protobuf.internal.encoder', 'google.protobuf.internal.enum_type_wrapper', 'google.protobuf.internal.field_mask', 'google.protobuf.internal.message_listener', 'google.protobuf.internal.python_message', 'google.protobuf.internal.testing_refleaks', 'google.protobuf.internal.type_checkers', 'google.protobuf.internal.well_known_types', 'google.protobuf.internal.wire_format', 'google.protobuf.json_format', 'google.protobuf.message', 'google.protobuf.message_factory', 'google.protobuf.proto', 'google.protobuf.proto_builder', 'google.protobuf.proto_json', 'google.protobuf.proto_text', 'google.protobuf.pyext.cpp_message', 'google.protobuf.runtime_version', 'google.protobuf.service_reflection', 'google.protobuf.source_context_pb2', 'google.protobuf.struct_pb2', 'google.protobuf.symbol_database', 'google.protobuf.text_encoding', 'google.protobuf.text_format', 'google.protobuf.timestamp', 'google.protobuf.timestamp_pb2', 'google.protobuf.type_pb2', 'google.protobuf.wrappers_pb2']
+IMPORT_MODULES = ['google.protobuf', 'google.protobuf.any', 'google.protobuf.any_pb2', 'google.protobuf.api_pb2', 'google.protobuf.compiler.plugin_pb2', 'google.protobuf.descriptor', 'google.protobuf.descriptor_database', 'google.protobuf.descriptor_pb2', 'google.protobuf.descriptor_pool', 'google.protobuf.duration', 'google.protobuf.duration_pb2', 'google.protobuf.empty_pb2', 'google.protobuf.field_mask_pb2', 'google.protobuf.internal.api_implementation', 'google.protobuf.internal.builder', 'google.protobuf.internal.containers', 'google.protobuf.internal.decoder', 'google.protobuf.internal.encoder', 'google.protobuf.internal.enum_type_wrapper', 'google.protobuf.internal.field_mask', 'google.protobuf.internal.message_listener', 'google.protobuf.internal.python_message', 'google.protobuf.internal.testing_refleaks', 'google.protobuf.internal.type_checkers', 'google.protobuf.internal.well_known_types', 'google.protobuf.internal.wire_format', 'google.protobuf.json_format', 'google.protobuf.message', 'google.protobuf.message_factory', 'google.protobuf.proto', 'google.protobuf.proto_builder', 'google.protobuf.proto_json', 'google.protobuf.pyext.cpp_message', 'google.protobuf.runtime_version', 'google.protobuf.service_reflection', 'google.protobuf.source_context_pb2', 'google.protobuf.struct_pb2', 'google.protobuf.symbol_database', 'google.protobuf.text_encoding', 'google.protobuf.text_format', 'google.protobuf.timestamp', 'google.protobuf.timestamp_pb2', 'google.protobuf.type_pb2', 'google.protobuf.wrappers_pb2']
 IMPORT_CHECK = r"(?<![\w.])(?:google.protobuf)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
