@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة protobuf للغة APL
 
 رسائل Protobuf. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.protobuf`.
